@@ -1,0 +1,146 @@
+/* =====================================
+   15. SHOPPING CART
+===================================== */
+
+.cart-panel {
+    position: sticky;
+    top: 100px;
+
+    padding: 22px;
+
+    background-color: white;
+
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.cart-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.cart-title h3 {
+    font-size: 21px;
+    color: #111111;
+}
+
+.cart-title span {
+    padding: 5px 9px;
+
+    background-color: #eeeeee;
+    color: #222222;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.cart-items {
+    max-height: 300px;
+    overflow-y: auto;
+    margin: 15px 0;
+}
+
+.empty-cart {
+    color: #777777;
+    font-size: 13px;
+}
+
+.cart-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #dddddd;
+
+    font-size: 13px;
+}
+
+.cart-row strong {
+    display: block;
+    color: #111111;
+}
+
+.cart-row small {
+    color: #777777;
+}
+
+.remove-btn {
+    padding: 5px 9px;
+
+    background-color: #eeeeee;
+    color: #222222;
+
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+
+    font-size: 11px;
+}
+
+.remove-btn:hover {
+    background-color: #222222;
+    color: white;
+}
+
+.cart-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 0;
+
+    border-top: 1px solid #dddddd;
+
+    font-size: 14px;
+}
+
+.cart-total strong {
+    color: black;
+    font-size: 19px;
+}
+
+.checkout-btn {
+    width: 100%;
+    text-align: center;
+}
+
+.clear-btn {
+    width: 100%;
+
+    margin-top: 10px;
+    padding: 10px;
+
+    background-color: white;
+    color: black;
+
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+.clear-btn:hover {
+    background-color: #222222;
+    color: white;
+}
+
+#cartMessage {
+    min-height: 20px;
+    margin-top: 12px;
+
+    color: #444444;
+
+    font-size: 12px;
+    text-align: center;
+}
+
+

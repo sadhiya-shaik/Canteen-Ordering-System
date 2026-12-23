@@ -1,0 +1,71 @@
+header {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background-color: #111111;
+    color: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 23px;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+nav a {
+    color: #cccccc;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.cart-shortcut {
+    padding: 9px 15px;
+
+    background-color: white;
+    color: black;
+
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.cart-shortcut span {
+    background-color: black;
+    color: white;
+
+    padding: 3px 7px;
+    border-radius: 50%;
+}
+
+.menu-toggle {
+    display: none;
+
+    border: none;
+    background: transparent;
+
+    color: white;
+    font-size: 25px;
+}

@@ -1,0 +1,96 @@
+/* =====================================
+   13. FOOD MENU SECTION
+===================================== */
+
+.menu-section {
+    background-color: #eeeeee;
+}
+
+.menu-layout {
+    display: grid;
+    grid-template-columns: 1.7fr 0.8fr;
+    align-items: start;
+    gap: 25px;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+
+/* =====================================
+   14. FOOD CARDS
+===================================== */
+
+.food-card {
+    overflow: hidden;
+
+    background-color: white;
+
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.food-emoji {
+    min-height: 125px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e5e5e5;
+
+    font-size: 65px;
+}
+
+.food-info {
+    padding: 15px;
+}
+
+.food-info h3 {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #111111;
+}
+
+.food-info p {
+    color: #444444;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.add-btn {
+    width: 100%;
+
+    padding: 10px;
+
+    background-color: #111111;
+    color: white;
+
+    border: 1px solid #111111;
+    border-radius: 5px;
+
+    font-weight: bold;
+    font-size: 12px;
+
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+

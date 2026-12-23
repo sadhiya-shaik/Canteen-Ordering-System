@@ -1,0 +1,93 @@
+
+
+.hero {
+    min-height: 510px;
+    padding: 70px 8%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+
+    background: #eeeeee;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.eyebrow {
+    color: #555555;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #111111;
+}
+
+.hero h1 span {
+    color: #555555;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.primary-btn {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    background-color: #111111;
+    color: white;
+
+    border: 1px solid #111111;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.hero-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+}
+
+.food-illustration {
+    width: 300px;
+    height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 15px solid white;
+    border-radius: 50%;
+
+    background-color: #d6d6d6;
+
+    font-size: 120px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+
+

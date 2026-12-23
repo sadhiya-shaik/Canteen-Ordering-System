@@ -1,0 +1,22 @@
+.intro-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    padding: 30px 8%;
+
+    background-color: white;
+}
+
+.intro-strip div {
+    text-align: center;
+}
+
+.intro-strip h2 {
+    color: black;
+    font-size: 28px;
+}
+
+.intro-strip p {
+    color: #777777;
+    font-size: 13px;
+}

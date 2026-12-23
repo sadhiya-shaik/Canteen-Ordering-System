@@ -1,0 +1,68 @@
+
+#clickEventOutput,
+#liveOutput,
+#hoverOutput,
+#keyOutput,
+#popupOutput {
+    margin-top: 15px;
+    padding: 12px 14px;
+
+    background-color: #eeeeee;
+    color: #222222;
+
+    border-left: 4px solid black;
+    border-radius: 4px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+.hover-zone {
+    min-height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px;
+
+    background-color: #eeeeee;
+
+    border: 2px dashed #888888;
+    border-radius: 7px;
+
+    color: #222222;
+
+    font-weight: bold;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.hover-zone.active {
+    background-color: #111111;
+    color: white;
+    border-color: black;
+}
+
+.popup-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.popup-grid .demo-card {
+    text-align: center;
+}
+
+.popup-grid h3 {
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+#popupOutput {
+    margin-top: 25px;
+}
+
+
